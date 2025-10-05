@@ -1,0 +1,40 @@
+.elementTop {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    & img {
+        width: 417px;
+        height: 435px;
+        border-radius: 20px;
+    }
+
+    & .info {
+        width: 417px;
+        padding: 35px 26px 0px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    & .infoDays {
+        width: 417px;
+        padding: 24px 26px 56px;
+        display: flex;
+        align-items: center;
+        
+
+        & .vectorImg {
+            width: 23px;
+            height: 23px;
+        }
+    }
+}
+p{
+    font-family: Poppins;
+font-weight: 500;
+font-size: 23.94px;
+line-height: 125%;
+letter-spacing: 0%;
+color: #5E6282;
+
+}

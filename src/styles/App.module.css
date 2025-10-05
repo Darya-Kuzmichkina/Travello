@@ -1,0 +1,60 @@
+.offer {
+  & .category {
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 23.94px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #5E6282;
+  }
+
+  & h2 {
+    font-family: Volkhov;
+    font-weight: 700;
+    font-size: 66.51px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+    color: #14183E;
+    margin: 13px 0px 90px;
+  }
+}
+.offerWrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+.selling {
+  & .category {
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 23.94px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #5E6282;
+    margin-top: 200px;
+  }
+
+  & h2 {
+    font-family: Volkhov;
+    font-weight: 700;
+    font-size: 66.51px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+    color: #14183E;
+    margin: 13px 0px 90px;
+  }
+}
+
+.topSelling {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
