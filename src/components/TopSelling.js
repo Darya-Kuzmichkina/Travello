@@ -1,4 +1,4 @@
-import style from "../styles/TopSelling.module.css";
+import style from "../styles/TopSelling.module.scss";
 import vector from "../assents/Vector.svg";
 function TopSelling({ el }) {
   return (

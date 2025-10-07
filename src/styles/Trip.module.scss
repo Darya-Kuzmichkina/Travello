@@ -1,0 +1,32 @@
+.elementTrip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 27px;
+
+    img {
+        width: 29px;
+        height: 29px;
+    }
+
+    .infoTrip {
+        h4 {
+            font-family: Poppins;
+            font-weight: 700;
+            font-size: 21.28px;
+            line-height: 125%;
+            letter-spacing: 0%;
+            color: #5E6282;
+        }
+
+        p {
+            font-family: Poppins;
+            font-weight: 400;
+            font-size: 21.28px;
+            line-height: 125%;
+            letter-spacing: 0%;
+            color: #5E6282;
+
+        }
+    }
+}

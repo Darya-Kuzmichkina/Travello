@@ -21,12 +21,14 @@
     margin: 13px 0px 90px;
   }
 }
+
 .offerWrap {
   display: flex;
   justify-content: space-between;
   align-items: center;
 
 }
+
 .selling {
   & .category {
     font-family: Poppins;
@@ -56,5 +58,57 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
 
+.trip {
+  width: 100%;
+  display: flex;
+  gap: 140px;
+  margin-top: 230px;
+
+  .left {
+    width: 50%;
+
+    .easy {
+      font-family: Poppins;
+      font-weight: 600;
+      font-size: 23.94px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      text-align: start;
+      color: #5E6282;
+
+    }
+
+    h2 {
+      font-family: Volkhov;
+      font-weight: 700;
+      font-size: 60.51px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      text-transform: capitalize;
+      color: #14183E;
+      padding: 19px 0 42px;
+    }
+
+    .tripwrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 65px;
+      width: 75%;
+    }
+  }
+
+  .right {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+      max-width: 645px;
+      max-height: 532px;
+    }
+
+  }
 }
